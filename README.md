@@ -1,6 +1,5 @@
 <img width="2520" height="1185" alt="Screenshot (455)" src="https://github.com/user-attachments/assets/5d3e3b8e-ebc3-40c5-8636-d7f1d7239933" />
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
 
 ## Development server
 
